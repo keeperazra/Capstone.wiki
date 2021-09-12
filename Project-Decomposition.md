@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/keeperazra/Capstone/main/Images/Score_LilyPond%20Mind%20Map%2020210912.png)
 * MediaWiki extension Score
 	* LilyPond
 		* Fixing it
