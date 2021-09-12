@@ -1,6 +1,8 @@
 Welcome to the Capstone wiki!
 
 # Project Ideas
+[[Project Decomposition]]
+
 ## Score
 MediaWiki extension [Score](https://mediawiki.org/wiki/Extension:Score) has a massive as of yet unpatched RCE (Remote Code Execution) vulnerability ([security disclosure](https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory)). This has had an impact on some communities<sup>[1]</sup> since the issue was initially hinted at last year.
 
