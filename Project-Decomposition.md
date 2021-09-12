@@ -1,63 +1,73 @@
 ![](https://raw.githubusercontent.com/keeperazra/Capstone/main/Images/Score_LilyPond%20Mind%20Map%2020210912.png)
-* MediaWiki extension Score
-	* LilyPond
-		* Fixing it
+# MediaWiki extension Score
 
-			Attempt to identify and implement possible remediations to the vulnerabilities.
-			* Contact maintainers
+## LilyPond
 
-				See security disclosure for point of contact  
-				[https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory](https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory)
-			* Code analysis
+### Fixing it
 
-				Strictly identify possible problems, and plan possible solutions.
-				* Tools
+Attempt to identify and implement possible remediations to the vulnerabilities.
 
-					Need to be identified, but also shouldn't be relied upon. There is only so much a tool can do
-				* Manual Review
+* Contact maintainers
 
-					Proceed this step with research on common vulnerabilities and their solutions.
-			* Code rewrite/bug fixing
+	See security disclosure for point of contact  
+	[https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory](https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory)
+* Code analysis
 
-				Test and retest every change. Changes made should also not impact existing functionality except where absolutely required for security. This step must be broken down into more clear objectives following code analysis.
-			* Attempt to identify other problems
+	Strictly identify possible problems, and plan possible solutions.
+	* Tools
 
-				Return to code analysis step after completing Code rewrite/bug fixing.
-		* Sandoxing/containerization
+		Need to be identified, but also shouldn't be relied upon. There is only so much a tool can do
+	* Manual Review
 
-			Investigate methods to sandbox/containerize the vulnerable code to mitigate the risks of utilizing it in an environment
-			* Firejail
+		Proceed this step with research on common vulnerabilities and their solutions.
+* Code rewrite/bug fixing
 
-				Previous recommended sandbox, no longer recommended following an escape.  
-				[https://phabricator.wikimedia.org/T258763](https://phabricator.wikimedia.org/T258763)
-			* Shellbox
+	Test and retest every change. Changes made should also not impact existing functionality except where absolutely required for security. This step must be broken down into more clear objectives following code analysis.
+* Attempt to identify other problems
 
-				Documentation, linked below, suggests it is not safe to run this on a container that runs anything else.  
-				[https://www.mediawiki.org/wiki/Shellbox](https://www.mediawiki.org/wiki/Shellbox)
-				* Kubernetes/Containerization
+	Return to code analysis step after completing Code rewrite/bug fixing.
 
-					Running Shellbox inside a kubernetes or other virtual container may additionally improve security.
-			* Pen testing/escape
+### Sandoxing/containerization
 
-				Attempt to exploit vulnerability in LilyPond. Determine access granted in target server, and attempt to escalate.
-			* Compare & Contrast
+Investigate methods to sandbox/containerize the vulnerable code to mitigate the risks of utilizing it in an environment
 
-				Identify advantages and disadvantages of utilizing either Firejail or Shellbox.
-	* GhostScript
+* Firejail
 
-		Unknown impact, may be related to some vulnerabilities
-	* Requirements
+	Previous recommended sandbox, no longer recommended following an escape.  
+	[https://phabricator.wikimedia.org/T258763](https://phabricator.wikimedia.org/T258763)
+* Shellbox
 
-		For install instructions see  
-		[https://www.mediawiki.org/wiki/Manual:Installation_guide](https://www.mediawiki.org/wiki/Manual:Installation_guide)  
-		[https://www.mediawiki.org/wiki/Extension:Score](https://www.mediawiki.org/wiki/Extension:Score)
-		* POC exploit code
+	Documentation, linked below, suggests it is not safe to run this on a container that runs anything else.  
+	[https://www.mediawiki.org/wiki/Shellbox](https://www.mediawiki.org/wiki/Shellbox)
+	* Kubernetes/Containerization
 
-			Proof of Concept code for exploit may be found in security task. Contacting maintainers may be additionally required for further details.
-			[https://phabricator.wikimedia.org/T257062](https://phabricator.wikimedia.org/T257062)
-		* Windows
+		Running Shellbox inside a kubernetes or other virtual container may additionally improve security.
+* Pen testing/escape
 
-			Uncertain if tested on windows, will have to install and test. Windows 11, may also be a worthy candidate.
-		* Linux (Debian probably)
+	Attempt to exploit vulnerability in LilyPond. Determine access granted in target server, and attempt to escalate.
+* Compare & Contrast
 
-			Install MediaWiki with Extension:Score on a Linux server. Cursory research is required to determine if using a different distribution (eg Debian or Ubuntu) would have any impact.
+	Identify advantages and disadvantages of utilizing either Firejail or Shellbox.
+
+## GhostScript
+
+Unknown impact, may be related to some vulnerabilities
+
+## Requirements
+
+For install instructions see  
+[https://www.mediawiki.org/wiki/Manual:Installation_guide](https://www.mediawiki.org/wiki/Manual:Installation_guide)  
+[https://www.mediawiki.org/wiki/Extension:Score](https://www.mediawiki.org/wiki/Extension:Score)
+
+### POC exploit code
+
+Proof of Concept code for exploit may be found in security task. Contacting maintainers may be required for further details.  
+[https://phabricator.wikimedia.org/T257062](https://phabricator.wikimedia.org/T257062)
+
+### Windows
+
+Uncertain if tested on windows, will have to install and test. Windows 11, may also be a worthy candidate.
+
+### Linux (Debian probably)
+
+Install MediaWiki with Extension:Score on a Linux server. Cursory research is required to determine if using a different distribution (eg Debian or Ubuntu) would have any impact.
