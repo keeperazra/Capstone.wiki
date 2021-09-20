@@ -1,4 +1,6 @@
 Welcome to the Capstone wiki!
+# Project milestones
+[[Project One Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/1).
 
 # Project Ideas
 [[Project Decomposition]]
