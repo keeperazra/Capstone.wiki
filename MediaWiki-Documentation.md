@@ -27,7 +27,7 @@ Add `RewriteRule`s to Apache2 for pretty URLs: [updated mediawiki.conf](https://
 
 ## Score Installation
 ```
-apt install lilypond ghostscript fluidsynth
+apt install lilypond ghostscript fluidsynth lame
 cd /srv/mediawiki/w/extensions/
 git clone https://github.com/wikimedia/mediawiki-extensions-Score Score
 ```
