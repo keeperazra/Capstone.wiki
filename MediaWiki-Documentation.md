@@ -33,5 +33,5 @@ git clone https://github.com/wikimedia/mediawiki-extensions-Score Score
 ```
 Append the following to the bottom of LocalSettings.php:
 ```php
-$wgLoadExtension( 'Score' );
+wfLoadExtension( 'Score' );
 ```
