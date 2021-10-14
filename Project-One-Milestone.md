@@ -20,7 +20,7 @@ This is not a formatted list, and I'm not happy about it either.
 * [LilyPond source code mirror](https://github.com/lilypond/lilypond) on GitHub.
 
 ## Theoretical attack vector
-It may be possible, using the proof of concept exploit, to upload a webshell into a directory writable by the www-data user. In stock MediaWiki, this would most likely be the images folder. You can then access this webshell to pivot throughout the system, and possibly perform privilege escalation. An immediately plausible target from this point is the database user and password available through the LocalSettings.php file, which may provide many interesting secrets.
+It *is* possible, using the proof of concept exploit, to upload a webshell into a directory writable by the www-data user. In stock MediaWiki, this would most likely be the images folder. You can then access this webshell to pivot throughout the system, and possibly perform privilege escalation. An immediately plausible target from this point is the database user and password available through the LocalSettings.php file, which may provide many interesting secrets.
 
 Proof of concept scheme code:
 ```scheme
