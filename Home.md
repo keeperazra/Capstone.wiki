@@ -4,6 +4,9 @@ Welcome to the Capstone wiki!
 
 [[Project Two Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/2).
 
+# CORE Components
+[[Concerns and Implications]]
+
 # Project Ideas
 [[Project Decomposition]]
 
