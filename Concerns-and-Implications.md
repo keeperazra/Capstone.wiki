@@ -21,7 +21,7 @@ Both of these matters are mitigated by proper security controls, as well the han
 ## Legal
 Again there are privacy concerns, as I have gone over above in the section on safety implications.
 
-Legal matters will also be impacted by computer hacking and unauthorized access laws. Again, this matter is handled by proper security procedures, as well as not doing anything myself that could be construed as illegal.
+Legal matters will also be impacted by computer hacking and unauthorized access laws [[4]](#4) [[5]](#5). Again, this matter is handled by proper security procedures, as well as not doing anything myself that could be construed as illegal.
 
 ## Economic
 Previously there was a lack of funding to obtain a developer to work on this issue. Currently, there is funding, but no developer [[2]](#2). Additionally, as an extension that is not part of MediaWiki core, maintenance is a rather low priority. Especially considering that the issue is not really resolvable in the MediaWiki extension, but in a piece of third-party software. My work here could effectively resolve this issue by contributing a potential fix.
@@ -39,3 +39,7 @@ Creating a Proof of Concept exploitation of any vulnerability has some serious i
 > The Wikimedia Foundation is looking to fund someone to contribute upstream to LilyPond to improve safe mode. If you're interested, please contact Tim Starling.
 
 <a id="3">3</a>: https://www.helpnetsecurity.com/2021/05/05/publishing-poc-exploits/
+
+<a id="4">4</a>: https://www.justice.gov/sites/default/files/criminal-ccips/legacy/2015/01/14/ccmanual.pdf
+
+<a id="5">5</a>: https://legislature.vermont.gov/statutes/fullchapter/13/087
