@@ -43,3 +43,5 @@ Creating a Proof of Concept exploitation of any vulnerability has some serious i
 <a id="4">4</a>: https://www.justice.gov/sites/default/files/criminal-ccips/legacy/2015/01/14/ccmanual.pdf
 
 <a id="5">5</a>: https://legislature.vermont.gov/statutes/fullchapter/13/087
+
+<a id="6">6</a>: https://techbeacon.com/security/anatomy-rce-are-open-source-vendors-repeating-app-sec-mistakes
