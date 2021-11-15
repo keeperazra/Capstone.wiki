@@ -12,7 +12,7 @@ This whole project is rather tied into Wikipedia and the open source community. 
 Musical communities cannot create and share musical score as easily on this software until changes have been made to make it more safe.
 
 ## Safety implications
-The WikiMedia Foundation has recently removed NDA access [[1]](#1) from individuals living under the rule of certain countries wherein there is credible threat that the government of that country would force these individuals to disclose private information. It is assumed that they would do so to discover the identities of political dissidents who are spreading their ideas online, as well as the identities of individuals who consume dissenting rhetoric. This vulnerability could be a target for these groups to gain access to this information.
+The Wikimedia Foundation has recently removed NDA access [[1]](#1) from individuals living under the rule of certain countries wherein there is credible threat that the government of that country would force these individuals to disclose private information. It is assumed that they would do so to discover the identities of political dissidents who are spreading their ideas online, as well as the identities of individuals who consume dissenting rhetoric. This vulnerability could be a target for these groups to gain access to this information.
 
 In a less specific sense, this vulnerability could also be leveraged by trolls or hackers to cause damage to whomever they are targeting (whether it be wiki users or the wiki host itself). As a personal anecdote, a wiki hosting site called Referata was taken offline after a hack that was done to target and harass a specific user.
 
