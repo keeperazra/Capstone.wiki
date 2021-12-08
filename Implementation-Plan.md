@@ -1,4 +1,4 @@
-Issues/Tasks are tracked in [this project](/keeperazra/Capstone/project/2).
+Issues/Tasks are tracked in [this project](/keeperazra/Capstone/projects/2).
 
 ## Milestones
 
