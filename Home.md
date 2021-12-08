@@ -2,6 +2,8 @@ Welcome to the Capstone wiki!
 
 [[Abstract]] * [[Background and History]]
 
+[[Implementation Plan]]
+
 # Project milestones
 [[Project One Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/1).
 
