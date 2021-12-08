@@ -20,6 +20,7 @@ Note: The first sprint will determine the trajectory for the rest of the project
   - Tasks:
     - Implement security objectives from previous sprint(s).
     - Investigate user-impact of new/updated software.
+    - To be determined.
 
 ## Dependencies
 I need a new testing environment. I think I'll be able to extend my laptop's storage (with my own resources) and simply handle this through VMware Workstation on my laptop, but I may need to get some VMs on the cyber.local vCenter.
