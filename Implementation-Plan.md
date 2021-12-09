@@ -2,7 +2,7 @@ Issues/Tasks are tracked in [this project](/keeperazra/Capstone/projects/2).
 
 ## Milestones
 
-Note: The first sprint will determine the trajectory for the rest of the project. The first task will determine whether or not I will create a new piece of software or work with LilyPond. This makes it hard to list out strict objectives, as they still need to be determined.
+Note: The first sprint will determine the trajectory for the rest of the project. The first task will determine whether or not I will create a new piece of software or work with LilyPond. This makes it hard to list out strict objectives, as they still need to be determined. General goals for these projects are listed in the LilyPond goals and New Software goals columns of the project. They will be converted to issues later once they are ready to be tracked properly, and also depending on which is chosen.
 
 - Sprint 1
   - Progress report for week 1.
