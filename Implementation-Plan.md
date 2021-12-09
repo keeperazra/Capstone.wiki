@@ -6,6 +6,7 @@ Note: The first sprint will determine the trajectory for the rest of the project
 
 I intend to try and make some new software first. This will be the goal of the first sprint. If this appears to be a feasible goal, I will be using the goals/tasks in the New Software goals column of the GitHub project listed above. If this is not a feasible goal, then I have listed the tasks necessary to improve the security of LilyPond in the LilyPond goals column of the same project. It is likely that only one set of tasks will be attempted, and the others will then be discarded.
 
+The sprints for the implementation period are to be organized as follows:
 - Sprint 1
   - Progress report for week 1.
   - Progress report for week 2.
