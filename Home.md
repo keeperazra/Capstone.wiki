@@ -1,6 +1,8 @@
 Welcome to the Capstone wiki!
 
-[[Abstract]] * [[Background and History]]
+[[Abstract]]
+
+[[Background and History]]
 
 [[Implementation Plan]]
 
