@@ -13,6 +13,8 @@ Welcome to the Capstone wiki!
 
 [[Sprint 3]]
 
+[[Sprint 4]]
+
 # Project milestones
 [[Project One Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/1).
 
