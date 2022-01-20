@@ -3,7 +3,7 @@ Deliverable statement: To explore the plausibility of being able to create new s
 [GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
 
 ## Objectives
-* Convert Objectives to discrete tasks
+* Convert Objectives to discrete tasks &mdash; Done (see links above)
 * Schedule Update meeting for week 3 (Second week of Sprint)
 * Schedule Report meeting for week 4 (Third week of Sprint)
   * Includes Demonstration
