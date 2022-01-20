@@ -6,6 +6,13 @@ Welcome to the Capstone wiki!
 
 [[Implementation Plan]]
 
+# Sprints
+[[Sprint 1]]
+
+[[Sprint 2]]
+
+[[Sprint 3]]
+
 # Project milestones
 [[Project One Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/1).
 
