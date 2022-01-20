@@ -1,5 +1,7 @@
 Deliverable statement: To explore the plausibility of being able to create new software that can render musical score. Ideally create or implement an existing basic rendering engine OR pivot back to LilyPond.
 
+[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
+
 ## Objectives
 * Convert Objectives to discrete tasks
 * Schedule Update meeting for week 3 (Second week of Sprint)
