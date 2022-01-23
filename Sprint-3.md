@@ -11,6 +11,8 @@ Week 9 (Second week) update meeting:
 
 Week 10 (Third week) report meeting:
 
+## References and Resources
+
 ## Weekly Reflections
 ### Week one reflection
 
