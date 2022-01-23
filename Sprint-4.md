@@ -11,6 +11,8 @@ Week 12 (Second week) update meeting:
 
 Week 13 (Third week) report meeting:
 
+## References and Resources
+
 ## Weekly Reflections
 ### Week one reflection
 
