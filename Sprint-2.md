@@ -11,6 +11,8 @@ Week 6 (Second week) update meeting:
 
 Week 7 (Third week) report meeting:
 
+## References and Resources
+
 ## Weekly Reflections
 ### Week one reflection
 
