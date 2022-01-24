@@ -17,9 +17,9 @@ Deliverable statement: To explore the plausibility of being able to create new s
 * Build basic rendering engine
 
 ## Meetings
-Week 3 (Second week) update meeting: 
+Week 3 (Second week) update meeting: February 4th at 9:30-10:00am
 
-Week 4 (Third week) report meeting:
+Week 4 (Third week) report meeting: February 10th at 3:00-3:15pm
 
 ## References and Resources
 
