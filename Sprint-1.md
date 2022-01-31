@@ -35,6 +35,15 @@ https://www.hanselman.com/blog/how-do-you-use-systemdrawing-in-net-core Creating
 ## Weekly Reflections
 ### Week one reflection
 
+In terms of completed goals, I've decided not to have a dedicated references page, as this would be an overly complicated page that I don't think would be useful for me, or anyone else using this wiki. Instead I've added sections to each sprint for references and resources. Next, I've concluded that I can create a new software, but that fully implementing a complete solution to the problem is not possible. What I mean by this is that I can create a rendering program, but that it would not meet the complexity required to be used as a replacement for the vulnerable software.
+
+Regarding the actual implementation of this software, I have decided that it will be written in C# and for .NET core. I will be working shortly on the [plan code structure](/keeperazra/Capstone/issues/26) task so as to get a better idea of the actual things I will need to make, however, the current rough implementation plan is:
+1. Create a simple PNG, see what other formats are available.
+2. Create a simple PNG with some musical symbols.
+3. Switch to design phase for complex elements.
+4. Implement designed structure.
+5. Create PNG with a simple scale. (Bonus clef, time signature, others?)
+
 ### Week two reflection
 
 ### Week three reflection
