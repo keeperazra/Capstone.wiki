@@ -13,6 +13,7 @@ Deliverable statement: To explore the plausibility of being able to create new s
 * Create Sprint 1 GitHub milestone
 * Choose programming language
 * Identify other software
+* Plan code structure
 * Create new GitHub repository for new code (May need to do something to create a global project of some sort).
 * Build basic rendering engine
 
