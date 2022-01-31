@@ -24,6 +24,14 @@ Week 4 (Third week) report meeting: February 10th at 3:00-3:15pm
 
 ## References and Resources
 
+https://bitbucket.org/Ajcek/manufakturalibraries/src/master/ Example of C# implementation of a Score rendering program.
+
+https://github.com/svejdo1/niffty/tree/master/org.niffty Same as above.
+
+http://www.unicode.org/charts/PDF/U1D100.pdf Unicode reference. It may be useful to render the required symbols from a font that implements these symbols.
+
+https://www.hanselman.com/blog/how-do-you-use-systemdrawing-in-net-core Creating images in C#.
+
 ## Weekly Reflections
 ### Week one reflection
 
