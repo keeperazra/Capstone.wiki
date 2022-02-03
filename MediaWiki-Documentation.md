@@ -1,7 +1,7 @@
 # Basic MediaWiki install
 ## Package install
 ```
-apt install php php-apcu php-intl php-mbstring php-mysql mariadb-server apache2 imagemagick git
+apt install php php-apcu php-intl php-mbstring php-mysql php-xml mariadb-server apache2 imagemagick git
 ```
 ## Apache2 initial configuration
 ```
@@ -16,12 +16,12 @@ systemctl restart apache2
 ## MediaWiki download and setup
 ```
 cd /srv
-wget https://releases.wikimedia.org/mediawiki/1.36/mediawiki-1.36.1.tar.gz
-tar -xzf mediawiki-1.36.1.tar.gz
+wget https://releases.wikimedia.org/mediawiki/1.35/mediawiki-1.35.5.tar.gz
+tar -xzf mediawiki-1.35.5.tar.gz
 mkdir mediawiki
-mv mediawiki-1.36.1/ mediawiki/w
+mv mediawiki-1.35.5/ mediawiki/w
 ```
-Proceed through MediaWiki installer, and setup any additional changes to [LocalSettings.php](https://github.com/keeperazra/Capstone/blob/eb2340a8845ea82882e91b1e9cdfbe60f8f4181d/mediawiki/LocalSettings.php)
+Proceed through MediaWiki installer, and setup any additional changes to [LocalSettings.php](https://github.com/keeperazra/Capstone/blob/eb2340a8845ea82882e91b1e9cdfbe60f8f4181d/mediawiki/LocalSettings.php) (notably $wgArticlePath)
 
 Add `RewriteRule`s to Apache2 for pretty URLs: [updated mediawiki.conf](https://github.com/keeperazra/Capstone/blob/41a37d6ab64a4e154bb169b7082266f90b7d2b6b/apache2/mediawiki.conf)
 
@@ -29,9 +29,11 @@ Add `RewriteRule`s to Apache2 for pretty URLs: [updated mediawiki.conf](https://
 ```
 apt install lilypond ghostscript fluidsynth lame
 cd /srv/mediawiki/w/extensions/
-git clone https://github.com/wikimedia/mediawiki-extensions-Score Score
+git clone -b REL1_35 https://github.com/wikimedia/mediawiki-extensions-Score Score
+git reset --hard 89b8cb5
 ```
 Append the following to the bottom of LocalSettings.php:
 ```php
 wfLoadExtension( 'Score' );
+$wgScoreSafeMode = false;
 ```
