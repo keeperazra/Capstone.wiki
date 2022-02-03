@@ -32,6 +32,8 @@ cd /srv/mediawiki/w/extensions/
 git clone -b REL1_35 https://github.com/wikimedia/mediawiki-extensions-Score Score
 git reset --hard 89b8cb5
 ```
+(This last step is optional, the intention is to revert back to commit 89b8cb589e80f82263473557ea3a2903d2f011d2 in Score, which is known to be exploitable.)
+
 Append the following to the bottom of LocalSettings.php:
 ```php
 wfLoadExtension( 'Score' );
