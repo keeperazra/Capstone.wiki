@@ -46,4 +46,7 @@ Regarding the actual implementation of this software, I have decided that it wil
 
 ### Week two reflection
 
+**Thursday night prior to meeting:**  
+No real major progress so far this week, looking to setup basic PNG creation this weekend, and start pulling other necessary resources (e.g. font(s) for symbols and text). The code structure planning task ([#26](/keeperazra/Capstone/issues/26)) will likely need to be pushed back to the next sprint, depending on how Week 3 goes.
+
 ### Week three reflection
