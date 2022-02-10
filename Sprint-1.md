@@ -32,8 +32,15 @@ http://www.unicode.org/charts/PDF/U1D100.pdf Unicode reference. It may be useful
 
 https://www.hanselman.com/blog/how-do-you-use-systemdrawing-in-net-core Creating images in C#.
 
-**PRIMARY RESOURCE:**  
-https://docs.microsoft.com/en-us/dotnet/api/SkiaSharp
+Extra Fonts:
+* Bravura: https://github.com/steinbergmedia/bravura
+* Leland: https://github.com/MuseScoreFonts/Leland
+* Sebastian: https://github.com/fkretlow/sebastian
+
+**PRIMARY RESOURCES:**  
+* https://docs.microsoft.com/en-us/dotnet/api/SkiaSharp
+* https://w3c.github.io/smufl/latest/
+* https://github.com/mattleibow/skiasharp-samples/blob/master/SharedDemo/SkiaSharp.Demos.cs
 
 ## Weekly Reflections
 ### Week one reflection
