@@ -53,6 +53,10 @@ I have for now identified that I will be using SkiaSharp or ImageSharp if the fo
 
 ### Week three reflection
 
+**February 9th**
+
 It feels like I'm closing out this week a little early and a little weak. I've created a new repository to store source code at https://github.com/keeperazra/CapstoneSource as it is easier to manage the code in its own repository. I have also cleared out the last remaining tasks from working on LilyPond, as I'm basically past the point of working on that.
 
-Further update in an hour or so, as I work to complete my ExampleImage class to render some sample images.
+~~Further update in an hour or so, as I work to complete my ExampleImage class to render some sample images.~~
+
+I have learned what I need to in order to render the very basic image found [here](/keeperazra/Capstone/blob/main/Images/demo.png). It is very simple, but this basic groundwork will allow me to do much more complicated things very soon. I am excided for what the next few weeks hold, even if I have not been progressing very fast, or according to plan. I will see about rendering some assorted music symbols shortly, but I think this is all I can do for the night.
