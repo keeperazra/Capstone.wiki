@@ -32,6 +32,9 @@ http://www.unicode.org/charts/PDF/U1D100.pdf Unicode reference. It may be useful
 
 https://www.hanselman.com/blog/how-do-you-use-systemdrawing-in-net-core Creating images in C#.
 
+**PRIMARY RESOURCE:**  
+https://docs.microsoft.com/en-us/dotnet/api/SkiaSharp
+
 ## Weekly Reflections
 ### Week one reflection
 
