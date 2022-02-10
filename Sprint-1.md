@@ -52,3 +52,7 @@ No real major progress so far this week, looking to setup basic PNG creation thi
 I have for now identified that I will be using SkiaSharp or ImageSharp if the former does not work well ([task link](/keeperazra/Capstone/issues/24)). Friday's meeting felt a bit shorter than expected, and was mildly impacted by the weather. That incident with the weather has still impacted me a bit, but that's not much of a point for here. Instead all I will say is that I've done less work this weekend than I would have otherwise desired. Still, I have created an argument parsing script and begun to lay out the structure of the code. I will be adding that to this GitHub for now until I decide on what I'm doing for [#25](/keeperazra/Capstone/issues/25). Added source to [/src](keeperazra/Capstone/tree/76befa02c00eee31a21da71541df0036134ccb79/src).
 
 ### Week three reflection
+
+It feels like I'm closing out this week a little early and a little weak. I've created a new repository to store source code at https://github.com/keeperazra/CapstoneSource as it is easier to manage the code in its own repository. I have also cleared out the last remaining tasks from working on LilyPond, as I'm basically past the point of working on that.
+
+Further update in an hour or so, as I work to complete my ExampleImage class to render some sample images.
