@@ -63,3 +63,6 @@ It feels like I'm closing out this week a little early and a little weak. I've c
 ~~Further update in an hour or so, as I work to complete my ExampleImage class to render some sample images.~~
 
 I have learned what I need to in order to render the very basic image found [here](/keeperazra/Capstone/blob/main/Images/demo.png). It is very simple (see [source](/keeperazra/CapstoneSource/tree/b98210605fd7822aa88fd178b67ca15dad14577c)), but this basic groundwork will allow me to do much more complicated things very soon. I am excided for what the next few weeks hold, even if I have not been progressing very fast, or according to plan. I will see about rendering some assorted music symbols shortly, but I think this is all I can do for the night.
+
+**February 10th*
+[Implemented example notes](/keeperazra/CapstoneSource/commit/ac3d9805a1a172b930ecad6504ffcf6e62d70f48) and am now prepared to move into the complicated part of the project. I next need to design a system to track symbols and symbol positions, and to add new ones to the appropriate position automagically. This is issue [#26](/keeperazra/Capstone/issues/26), the primary goal for Sprint 2.
