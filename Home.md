@@ -2,11 +2,11 @@ Welcome to the Capstone wiki!
 
 For up to date information on the status of this project, check out the Sprints section below, and the Implementation Documentation page linked below. Other pages linked from this page may contain other relevant information but are also likely outdated.
 
-[[Abstract]]
+[[Abstract]] -- Purpose outdated
 
 [[Background and History]]
 
-[[Implementation Plan]]
+[[Implementation Plan]] -- Outdated
 
 [[Implementation Documentation]]
 
