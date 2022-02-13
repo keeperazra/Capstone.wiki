@@ -6,6 +6,8 @@ Welcome to the Capstone wiki!
 
 [[Implementation Plan]]
 
+[[Implementation Documentation]]
+
 # Sprints
 [[Sprint 1]]
 
