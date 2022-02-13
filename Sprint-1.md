@@ -59,7 +59,7 @@ Regarding the actual implementation of this software, I have decided that it wil
 **Thursday night prior to meeting:**  
 No real major progress so far this week, looking to setup basic PNG creation this weekend, and start pulling other necessary resources (e.g. font(s) for symbols and text). The code structure planning task ([#26](/keeperazra/Capstone/issues/26)) will likely need to be pushed back to the next sprint, depending on how Week 3 goes.
 
-I have for now identified that I will be using SkiaSharp or ImageSharp if the former does not work well ([task link](/keeperazra/Capstone/issues/24)). Friday's meeting felt a bit shorter than expected, and was mildly impacted by the weather. That incident with the weather has still impacted me a bit, but that's not much of a point for here. Instead all I will say is that I've done less work this weekend than I would have otherwise desired. Still, I have created an argument parsing script and begun to lay out the structure of the code. I will be adding that to this GitHub for now until I decide on what I'm doing for [#25](/keeperazra/Capstone/issues/25). Added source to [/src](keeperazra/Capstone/tree/76befa02c00eee31a21da71541df0036134ccb79/src).
+I have for now identified that I will be using SkiaSharp or ImageSharp if the former does not work well ([task link](/keeperazra/Capstone/issues/24)). Friday's meeting felt a bit shorter than expected, and was mildly impacted by the weather. That incident with the weather has still impacted me a bit, but that's not much of a point for here. Instead all I will say is that I've done less work this weekend than I would have otherwise desired. Still, I have created an argument parsing script and begun to lay out the structure of the code. I will be adding that to this GitHub for now until I decide on what I'm doing for [#25](/keeperazra/Capstone/issues/25). Added source to [/src](/keeperazra/Capstone/tree/76befa02c00eee31a21da71541df0036134ccb79/src).
 
 ### Week three reflection
 
@@ -74,5 +74,13 @@ I have learned what I need to in order to render the very basic image found [her
 **February 10th**  
 [Implemented example notes](/keeperazra/CapstoneSource/commit/ac3d9805a1a172b930ecad6504ffcf6e62d70f48) and am now prepared to move into the complicated part of the project. I next need to design a system to track symbols and symbol positions, and to add new ones to the appropriate position automagically. This is issue [#26](/keeperazra/Capstone/issues/26), the primary goal for Sprint 2.
 
-**February 13th**
+**February 13th**  
 I've added a page on [[Implementation Documentation]] that will contain actual documentation notes and planning. It will be much cleaner and easier to manage than these reflections or looking at individual tasks. My next step is to make sure the reflections contain all information they need, and that the demonstration is ready to go. Then record.
+
+## Conclusion
+Overall, I think this Sprint went rather well. I had divided the work down into multiple smaller tasks that were simple enough to complete. I did however, have two tasks (plan code structure and build basic rendering engine) that needed to be re-scoped.  
+The meetings were scheduled and took place with little to no issue, and I very much like the setup I've created for these wiki pages.  
+I've elected to use C# with a few other dependencies. These being SkiaSharp for image rendering and fonts (such as Bravura) for the musical symbols.  
+Planning the code structure was pushed out to Sprint two, as it didn't work well for what I wound up doing for this sprint. It is also a rather open-ended task that needs to be broken down better. This will be essentially the "deliverable" for week one of Sprint two, along side the other clerical duties of the start of the new sprint.  
+I've created a new repository for the source code at [CapstoneSource](/keeperazra/CapstoneSource). This makes managing the source much easier than it would be to contain the code in this repository. For organization purposes, all tasks will be in this repository.  
+The task for a basic rendering engine was rescoped into basic image generation. This was implemented in the source code as [ExampleImage](/keeperazra/CapstoneSource/blob/ed97d59a24431606d35466a3ef59fb2728ff466e/Capstone/ImageGeneration/ExampleImage.cs). This is primarily because the rendering engine part of the task was effectively completed by the usage of the SkiaSharp library. Additionally, anything more complicated would have to wait on the design task in Sprint two.
