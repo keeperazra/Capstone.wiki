@@ -1,3 +1,5 @@
+**This page was used early in the design process, but is now heavily outdated. For current progress, see [[Home#Sprints]] or [[Implementation Documentation]]**
+
 ![](https://raw.githubusercontent.com/keeperazra/Capstone/main/Images/Score_LilyPond%20Mind%20Map%2020210912.png)
 # MediaWiki extension Score
 
