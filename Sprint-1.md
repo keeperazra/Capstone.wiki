@@ -73,3 +73,6 @@ I have learned what I need to in order to render the very basic image found [her
 
 **February 10th**  
 [Implemented example notes](/keeperazra/CapstoneSource/commit/ac3d9805a1a172b930ecad6504ffcf6e62d70f48) and am now prepared to move into the complicated part of the project. I next need to design a system to track symbols and symbol positions, and to add new ones to the appropriate position automagically. This is issue [#26](/keeperazra/Capstone/issues/26), the primary goal for Sprint 2.
+
+**February 13th**
+I've added a page on [[Implementation Documentation]] that will contain actual documentation notes and planning. It will be much cleaner and easier to manage than these reflections or looking at individual tasks. My next step is to make sure the reflections contain all information they need, and that the demonstration is ready to go. Then record.
