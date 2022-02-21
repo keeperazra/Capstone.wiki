@@ -1,10 +1,22 @@
-Deliverable statement:
+Deliverable statement: Design and implement code for character positioning and character mapping (map symbols to Unicode ids).
 
 [GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
 
 ## Objectives
 * Convert Objectives to discrete tasks
-* 
+* Design and implement character name to Unicode mapping.
+  * Stretch goal: Implement fallback system for font not supporting certain characters.
+* Design and implement document class.
+  * Document class controls image size, margins, and staff position.
+* Design and implement element class.
+  * Element class provides basic wrapping for elements in the document, including the ability for the element to specify "snap" points to chain the next item.
+* Design and implement class for notes.
+  * Primarily should be used for drawing stems but may be useful for the stretch goal.
+* Design and implement staff class.
+  * Staff class draws the staff lines, and provides the snap points for multiple symbols (time signature, clef, first note snap point, and others).
+  * It should also implement controls for measures.
+* Stretch goal: Design and implement a system for complex multi-symbol elements (eighth notes, slurs, etc.)
+* Stretch goal 2: Implement basic scale rendering from ExampleImage.cs
 
 ## Meetings
 Week 6 (Second week) update meeting: 
@@ -15,6 +27,7 @@ Week 7 (Third week) report meeting:
 
 ## Weekly Reflections
 ### Week one reflection
+Slow start, basically only had time for administration. Still did manage to prepare the sprint, though this ideally should have been done at the start of the week. This progress is rather underwhelming, but I believe I can still manage to complete this sprint's goals in the next two weeks.
 
 ### Week two reflection
 
