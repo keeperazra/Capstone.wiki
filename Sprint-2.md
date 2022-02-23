@@ -30,7 +30,7 @@ Week 7 (Third week) report meeting:
 Slow start, basically only had time for administration. Still did manage to prepare the sprint, though this ideally should have been done at the start of the week. This progress is rather underwhelming, but I believe I can still manage to complete this sprint's goals in the next two weeks.
 
 ### Week two reflection
-**February 23rd**
+**February 23rd**  
 Added a few missing tasks for weekly reflections, as well as scheduled meetings. It's a bit late, but I've not been feeling that well, and I have a large number of labs due very soon.
 
 ### Week three reflection
