@@ -1,6 +1,6 @@
 Deliverable statement: Design and implement code for character positioning and character mapping (map symbols to Unicode ids).
 
-[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
+[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/4) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
 
 ## Objectives
 * Convert Objectives to discrete tasks
