@@ -24,6 +24,10 @@ Week 6 (Second week) update meeting:
 Week 7 (Third week) report meeting:
 
 ## References and Resources
+**PRIMARY RESOURCES:**  
+* https://docs.microsoft.com/en-us/dotnet/api/SkiaSharp
+* https://w3c.github.io/smufl/latest/
+* https://github.com/mattleibow/skiasharp-samples/blob/master/SharedDemo/SkiaSharp.Demos.cs
 
 ## Weekly Reflections
 ### Week one reflection
