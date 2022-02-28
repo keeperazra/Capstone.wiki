@@ -37,4 +37,7 @@ Slow start, basically only had time for administration. Still did manage to prep
 **February 23rd**  
 Added a few missing tasks for weekly reflections, as well as scheduled meetings. It's a bit late, but I've not been feeling that well, and I have a large number of labs due very soon.
 
+**February 27/28**  
+I got delayed due to some volunteer duties. I've so far been working on Character mapping using the official SMuFL reference. This has come together rather well, even though I've had to do a bit of figuring out to get it working. It's mostly done (at least for what I need), though it will need some touch ups later when I get to processing user input (it serves my needs now but that might change as the project develops). I'll consider this task closed for now until requirements change.
+
 ### Week three reflection
