@@ -10,6 +10,7 @@ Deliverable statement: Complete leftover tasks, then design and implement code n
 * Complete staff class
   * May be dependent on measures and time signatures
 * Design and implement class(es) for measures and time signatures
+* Improve code documentation&mdash;inline and on wiki
 * Consider stretch goals
 
 ## Meetings
