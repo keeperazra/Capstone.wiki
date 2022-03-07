@@ -1,6 +1,6 @@
 Deliverable statement: Complete leftover tasks, then design and implement code necessary for putting notes on a staff.
 
-[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
+[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/5) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
 
 ## Objectives
 * Convert Objectives to discrete tasks
