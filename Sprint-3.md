@@ -26,6 +26,10 @@ Week 10 (Third week) report meeting:
 
 ## Weekly Reflections
 ### Week one reflection
+No work this week. I was perhaps a bit too eager for spring break. I perhaps need to work a bit on motivation, but I don't think I'll actually have much trouble getting going again.
+
+**March 21:**  
+Technically we are in week two now, but I've only just gotten around to (mostly) completing this sprint's "administration" work today. For this reason, I'm including this in the first week's reflections. I'm not worried about being able to complete the tasks I have laid out, even given the unexpected difficulty I had last sprint. I may be a bit slow getting back up to speed, however.
 
 ### Week two reflection
 
