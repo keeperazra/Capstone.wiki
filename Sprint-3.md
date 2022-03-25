@@ -32,5 +32,7 @@ No work this week. I was perhaps a bit too eager for spring break. I perhaps nee
 Technically we are in week two now, but I've only just gotten around to (mostly) completing this sprint's "administration" work today. For this reason, I'm including this in the first week's reflections. I'm not worried about being able to complete the tasks I have laid out, even given the unexpected difficulty I had last sprint. I may be a bit slow getting back up to speed, however.
 
 ### Week two reflection
+**March 24:**  
+I've partially fixed the text problem by adding new snap positions for text elements that snaps to the text line. Next I need to make a modification to I can be sure I'm placing the symbols in the proper location. I am currently working on this problem.
 
 ### Week three reflection
