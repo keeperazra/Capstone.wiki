@@ -33,6 +33,7 @@ Technically we are in week two now, but I've only just gotten around to (mostly)
 
 ### Week two reflection
 **March 24:**  
-I've partially fixed the text problem by adding new snap positions for text elements that snaps to the text line. Next I need to make a modification to I can be sure I'm placing the symbols in the proper location. I am currently working on this problem.
+I've partially fixed the text problem by adding new snap positions for text elements that snaps to the text line. Next I need to make a modification to I can be sure I'm placing the symbols in the proper location. I am currently working on this problem.  
+UPDATE: This problem does not appear to be significant for constructing notes. I should be able to create them properly without issue without need for further modifications. Also, calculating the proper offset for text means I technically do not have to modify existing code to adjust the problem (which currently only applies to plaintext).
 
 ### Week three reflection
