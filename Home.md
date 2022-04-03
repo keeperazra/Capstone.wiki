@@ -10,6 +10,8 @@ For up to date information on the status of this project, check out the Sprints 
 
 [[Implementation Documentation]]
 
+[[Code Documentation]]
+
 # Sprints
 [[Sprint 1]]
 
