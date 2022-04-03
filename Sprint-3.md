@@ -42,3 +42,6 @@ I've begun working on creating a sample note based on a full note sample. I'm ha
 ### Week three reflection
 **March 30**  
 Basic notes implementation is done. There are still a few TODOs, but those are more on the polishing end of things. What I have now will suffice to get the demo that I want done. I feel fairly comfortable moving forward with implementing the staff, time signatures, and measures. However, I will still want to go over my notes class tomorrow to see if it will be needing any improvements that I should make now. If not, I'll close the task and move forward with the others.
+
+**April 2:**  
+Created [[Code Documentation]]. This is a massive improvement to my documentation. I'll be tweaking this and updating it each time I make a change to my codebase. I also intend to improve how I handle documenting methods so that it will include descriptions of the parameters.
