@@ -1,11 +1,17 @@
-This describes the layout and functionality of the code in [CapstoneSource](/keeperazra/CapstoneSource)
+This describes the layout and functionality of the code in [CapstoneSource](/keeperazra/CapstoneSource).
+
+Note: Sections titled "Possible Improvements" detail changes I generally consider to be "stretch goals." This is to say that it would be nice to have them implemented by the end of the project, but there is no requirement to do so. In fact, most of them will likely not be implemented at all unless they wind up blocking some other required task.
 
 # Core files
 ## Program.cs
 Main function of the program. Will eventually be used to build the text parser and then render the image, but is currently only used for generating test images.
 
+[Current file in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/Program.cs)
+
 ## ArgParser.cs
 Contains an implementation for command line argument interpretation. This file is designed to be modular, in that it can be dropped into another project and used to parse command line arguments there without modification.
+
+[Current file in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ArgParser.cs)
 
 <details>
 <summary>Full class breakdown and examples</summary>
@@ -90,8 +96,183 @@ if (kwargs.ContainsKey("flagSet"))
 </details>
 
 # Resources
+Non-code resources packaged into the program for utilization. [Current contents in CapstoneSource](https://github.com/keeperazra/CapstoneSource/tree/master/Capstone/Resources)
 ## Bravura.otf and BravuraText.otf
 Font files for [Bravura](https://github.com/steinbergmedia/bravura/tree/master/redist/otf)
 
 ## glyphnames.json
 File mapping glyph names to utf8 codepoints. [Source](https://github.com/w3c/smufl/blob/gh-pages/metadata/glyphnames.json).
+
+# ImageGeneration
+Files related to image generation and rendering. These are listed here in a somewhat arbitrary order. [Current contents in CapstoneSource](https://github.com/keeperazra/CapstoneSource/tree/master/Capstone/ImageGeneration)
+
+## SymbolMapping
+Code wrapper to perform lookups from [glyphnames.json](#glyphnamesjson).
+
+[Current file in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/SymbolMapping.cs)
+
+<details>
+<summary> Full breakdown of classes </summary>
+
+### GlyphLookup class
+Loads [glyphnames.json](#glyphnamesjson) into a C# readable format. Performs a lookup to convert a glyph's name to a string containing its UTF-8 character.
+
+#### Property
+| Name | Description |
+| -- | -- |
+| GlyphNames | [GlyphNames](#glyphnames-class) object mapping a string glyph name to a [GlyphData](#glyphdata-class) object containing the codepoint and other information about the glyph. |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| GlyphLookup | Constructor, calls LoadGlyphMap |
+| LoadGlyphMap | Reads the glyphnames.json file and performs JSON deserialization to a [GlyphNames](#glyphnames-class) object stored in the GlyphNames property. |
+| GetCharacter | Takes the name of a glyph as a string, looks it up in GlyphNames, pulls the UTF-8 codepoint, and builds a string containing that UTF-8 character. Returns a string, not a char. |
+
+### GlyphNames class
+Dictionary representing the glyphnames.json file as a C# object. Maps the glyph name as a string with the [GlyphData](#glyphdata-class) representing the information on that glyph.
+
+### GlyphData class
+Represents the data known about a glyph. Contains three properties.
+
+#### Properties
+| Name | Description |
+| -- | -- |
+| Codepoint | string, UTF-8 codepoint. In the format of `U+1234`, which would represent the character `\u1234` |
+| Description | string, description of the glyph. Unused by us, required for deserialization. |
+| AlternateCodepoint | string, UTF-8 codepoint for alternate version of glyph. Unused by us, but could be utilized as a fallback. |
+
+### Possible improvements
+* LoadGlyphMap can be removed and its functionality shifted to the GlyphNames constructor
+
+</details>
+
+## ExampleImage.cs
+Used for building example images. Rather awkward in implementation, so much so that Program.cs is currently being used for this purpose. Needs significant overhaul if it is to remain in the project.
+
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/ExampleImage.cs)
+
+## Document.cs
+Representation of the "document" or image that will be generated. Includes file handling.
+
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/Document.cs)
+
+<details>
+<summary> Full code breakdown </summary>
+
+### Document class
+Used to control a file for the image as well as other image properties.
+
+#### Properties and Fields
+| Name | Description |
+| -- | -- |
+| Dimensions | SKPointI (integer coordinates), integer coordinate representing the size of the document/image. |
+| Margins | SKPoing (floating point coordinates), floating point coordinate representing the size of the margins. |
+| MusicFont | SKTypeface, font for use in rendering musical glyphs. |
+| MusicPaint | SKPaint, paint object used for painting musical glyphs. |
+| TextFont | SKTypeface, font used for rendering text. |
+| TextPaint | SKPaint, paint object used for rendering text. |
+| Surface | SKSurface, surface representing the whole of the image. |
+| Canvas | SKCanvas, canvas whose draw methods are used to modify the Surface. |
+| filePath | string, path to the file which this Document represents (this file will be overwritten!). |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| Document | Constructor. Generates a document object. filePath and Dimensions are required arguments. Margins is optional and defaults to 50x50px. |
+| LoadFontDefaults | Private function. Loads in Bravura as the MusicFont and SkiaSharp's default as the TextFont. Also sets the MusicPaint and TextPaint properties which also include these fonts. |
+| LoadCanvas | Private function. Creates the Surface and Canvas. Loads the canvas with a white background. |
+| SaveFile | Encodes the pixels drawn on the Surface to a PNG and writes it to the file at the filePath. |
+
+### Possible improvements
+* Font sizes should be more easily configured. Changing them currently requires reassigning the *Paint properties.
+* SaveFile should check for an existing file and have differing behavior if the file exists.
+
+</details>
+
+## Element.cs
+Contains classes representing different elements that can be added to a [Document](#document-class).
+
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/Element.cs)
+
+<details>
+<summary> Full breakdown of classes </summary>
+
+### IElement class
+Abstract class that defines common behavior of elements.
+
+#### Properties and Fields
+| Name | Description |
+| -- | -- |
+| ElementType | Represents the type of element this is. |
+| Position | SKPoint, coordinates where this element will be drawn. |
+| Size | SKPoint, coordinates representing the size of the element. |
+| Document | [Document](#document-class) containing this element. |
+| FontSize | float, font size. |
+| Paint | SKPaint used for drawing this element. |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| Draw | Abstract method that must be implemented by the element class. Used to draw the element on the Document's Canvas. |
+| SnapTo | Method used to find various coordinates on the border of the object. By default calculates by adding a part of the Size to the Position. Takes an options offset that gets added to the result. |
+
+### PrimitiveElement class
+Not implemented. Likely unnecessary, but may be utilized at a later point as a wrapper for simple lines and curves.
+
+### TextElement class
+Implements [IElement](#ielement-class). Represents text drawn onto the Document. Inherits all properties, fields, and methods from IElement. As such, only new and overridden properties will be listed here.
+
+#### Properties and Fields
+| Name | Description |
+| --- | --- |
+| Text | string, the text that is to be rendered. |
+| TextBounds | SKRect, rectangle object representing the boundaries of the text. |
+
+#### Methods
+| Name | Description |
+| --- | --- |
+| TextElement | Constructor. pos is the Postion, and size is the fontSize. size is optional and defaults to 16. Loads Paint as TextPaint from the Document and updates the fontSize. TextBounds is calculated using this information. Size is assigned, but is inaccurate. |
+| GetPaintAndTextSize | Internal method used for loading in Paint and calculating TextBounds. |
+| Draw | Draws the text to the canvas. |
+| SnapTo | Overrides the default SnapTo to allow for three additional snap positions based on text. Using `SnapPosition.TextRight` will allow you to draw more text level with the current text. Non-text snap positions may not be level with the text.
+
+### GlyphElement class
+Extends [TextElement](#textelement-class). Inherits the properties, fields, and methods of both TextElement and (by extension) [IElement](#ielement-class).  The only customizations are as follows:
+* The default for the font size is bumped to 24.
+* The GlyphElement constructor contains an optional boolean (false by defaults). If this parameter is true, the text passed to the GlyphElement is treated as the glyph name, and the constructor will use [GlyphLookup](#glyphlookup-class) to convert this name into the glyph.
+* GetPaintAndTextSize is overridden to use the MusicPaint as the default paint.
+
+</details>
+
+## Notes.cs
+Contains class(es) used to represent and build notes.
+
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/Notes.cs)
+
+<details>
+<summary> Full class breakdown </summary>
+
+### Note class
+Implements [IElement](#ielement-class). Complex element representing a note. A note is built from a note head, an optional stem, and an optional tail.
+
+#### Properties and Fields
+| Name | Description | 
+| -- | -- |
+| Head | [GlyphElement](#glyphelement-class) representing the head of the note. |
+| Tail | GlyphElement representing the tail/flag of the note. |
+| Stem | SKPath, a line connecting the Tail and the Head. |
+| Direction | Identifies whether this note is oriented up or down. |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| Note | Constructor. Sets the Head based on a headType string (which **must** be the name of a notehead glyph). If the tailType is provided (it must also be the name of a glyph), it is also configured. Stem is only created if the Tail is included.
+| Draw | Draws the note. |
+
+### Possible improvements
+* SnapTo is not implemented and will break.
+* Head, Tail, and Stem can all be drawn with three different paints.
+* The positioning of the Stem and Tail depends on hard coded offsets from the Head position. These offsets will not work if the font size is much larger or smaller than default.
+
+</details>
