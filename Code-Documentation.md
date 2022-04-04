@@ -269,8 +269,8 @@ Implements [IElement](#ielement-class). Complex element representing a note. A n
 #### Methods
 | Name | Description |
 | -- | -- |
-| Note | Constructor. Sets the Head based on a headType string (which **must** be the name of a notehead glyph). If the tailType is provided (it must also be the name of a glyph), it is also configured. Stem is only created if the Tail is included.
-| Draw | Draws the note. |
+| Note | Constructor. The note is built entirely based on its duration and position on the staff. The Head, Tail, and Stem are not generated until drawn, as otherwise it becomes impossible to update their positions easily. |
+| Draw | Draws the note. Sets the Head based on a headType string (which **must** be the name of a notehead glyph). If the tailType is provided (it must also be the name of a glyph), it is also configured. Stem is only created if the Tail is included. |
 
 ### Possible improvements
 * SnapTo is not implemented and will break.
@@ -283,7 +283,7 @@ Implements [IElement](#ielement-class). Complex element representing a note. A n
 ## Staff.cs
 Implements and controls the staff. Also implements distributing notes among measures based on the time signature.
 
-UPDATE ME! Not yet live on GitHub!
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/Staff.cs)
 
 <details>
 <summary> Full code breakdown </summary>
@@ -299,12 +299,13 @@ Renders staff and stores notes, clef, and time signature.
 | measuredNotes | ArrayList of arrays of notes that have been divided into measures based on the TimeSignature. |
 | Clef | [GlyphElement](#glyphelement-class) for the clef symbol (optional). |
 | Document | [Document](#document-class) where the staff will be drawn onto. |
+| lineSep | int, Constant hard-coded separation distance for each staff line. |
 
 #### Methods
 | Name | Description |
 | -- | -- |
-| Staff | Constructor. All arguments are optional. Calls MeasureNotes. |
-| Draw | Draws the staff and all the notes it knows. |
+| Staff | Constructor. All arguments except the Document are optional. Calls MeasureNotes. |
+| Draw | Draws the staff, Clef (if defined), TimeSignature (if defined), and all the notes it knows. Currently, defining a TimeSignature prevents any notes from being rendered due to [this comment](https://github.com/keeperazra/Capstone/issues/36#issuecomment-1087159887) |
 | MeasureNotes | This function performs the act of dividing notes into measures. This operation uses the values inside notes, in combination with TimeSignature to populate measuredNotes. If notes or TimeSignature is null (i.e. not provided), no action is taken). |
 
 </details>
@@ -312,7 +313,7 @@ Renders staff and stores notes, clef, and time signature.
 ## TimeControl.cs
 Perhaps improperly named, this currently only is for the drawing of an element that represents the time signature.
 
-UPDATE ME! Not yet live on GitHub!
+[Current version in CapstoneSource](https://github.com/keeperazra/CapstoneSource/blob/master/Capstone/ImageGeneration/TimeControl.cs)
 
 <details>
 <summary> Full code breakdown </summary>
