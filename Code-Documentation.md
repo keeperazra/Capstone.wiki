@@ -263,6 +263,8 @@ Implements [IElement](#ielement-class). Complex element representing a note. A n
 | Tail | GlyphElement representing the tail/flag of the note. |
 | Stem | SKPath, a line connecting the Tail and the Head. |
 | Direction | Identifies whether this note is oriented up or down. |
+| staffOffset | float, identifies the vertical offset of the note on the staff. 0 is the middle line. Positive integers are the lines above the middle line, and negative integers are the lines below. |
+| Duration | int, duration of the note. 1 is whole, 2 is half, 4 is quarter, etc. Larger number means shorter note. Duration must be even or 1. |
 
 #### Methods
 | Name | Description |
@@ -274,5 +276,63 @@ Implements [IElement](#ielement-class). Complex element representing a note. A n
 * SnapTo is not implemented and will break.
 * Head, Tail, and Stem can all be drawn with three different paints.
 * The positioning of the Stem and Tail depends on hard coded offsets from the Head position. These offsets will not work if the font size is much larger or smaller than default.
+* Duration must actually be a power of two, not just even.
 
 </details>
+
+## Staff.cs
+Implements and controls the staff. Also implements distributing notes among measures based on the time signature.
+
+UPDATE ME! Not yet live on GitHub!
+
+<details>
+<summary> Full code breakdown </summary>
+
+### Staff class
+Renders staff and stores notes, clef, and time signature.
+
+#### Properties and Fields
+| Name | Description |
+| -- | -- |
+| TimeSignature | [TimeSignature](#timesignature-class) glyph (optional). |
+| notes | ArrayList of [Note](#note-class)s to be drawn on the staff. |
+| measuredNotes | ArrayList of arrays of notes that have been divided into measures based on the TimeSignature. |
+| Clef | [GlyphElement](#glyphelement-class) for the clef symbol (optional). |
+| Document | [Document](#document-class) where the staff will be drawn onto. |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| Staff | Constructor. All arguments are optional. Calls MeasureNotes. |
+| Draw | Draws the staff and all the notes it knows. |
+| MeasureNotes | This function performs the act of dividing notes into measures. This operation uses the values inside notes, in combination with TimeSignature to populate measuredNotes. If notes or TimeSignature is null (i.e. not provided), no action is taken). |
+
+</details>
+
+## TimeControl.cs
+Perhaps improperly named, this currently only is for the drawing of an element that represents the time signature.
+
+UPDATE ME! Not yet live on GitHub!
+
+<details>
+<summary> Full code breakdown </summary>
+
+### TimeSignature class
+Implements [IElement](#ielement-class). Used for rendering the time signature glyph(s).
+
+#### Properties and Fields
+| Name | Description |
+| -- | -- |
+| SigPrefix | All time signature glyph names have the prefix `timeSig`, which is stored in this constant. |
+| Upper | int, the upper numeral of the time signature. This number must be between 1 and 99 (inclusive). |
+| Lower | int, the lower numeral of the time signature. This number must be between 1 and 99 (inclusive). |
+| glyphOverride | string, glyph name of a singular overriding glyph to be rendered in the place of the standard numerals. This should either be `timeSigCommon` or `timeSigCutCommon`, but no check is made to verify this. |
+
+#### Methods
+| Name | Description |
+| -- | -- |
+| TimeSignature | Constructor. glyphOverride is optional and defaults to an empty string. |
+| Draw | If glyphOverride is not an empty string, draws the glyph at the element position. Otherwise, constructs a standard time signature with upper and lower numerals. |
+
+</details>
+
