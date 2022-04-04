@@ -45,3 +45,8 @@ Basic notes implementation is done. There are still a few TODOs, but those are m
 
 **April 2:**  
 Created [[Code Documentation]]. This is a massive improvement to my documentation. I'll be tweaking this and updating it each time I make a change to my codebase. I also intend to improve how I handle documenting methods so that it will include descriptions of the parameters.
+
+**April 3:**  
+I've completed all the tasks for this sprint with a fair degree of satisfaction over how well I've done. I've created two example renders ([sample clef ts.png](https://github.com/keeperazra/Capstone/blob/main/Images/sample%20clef%20ts.png) and [sample scales.png](https://github.com/keeperazra/Capstone/blob/main/Images/sample%20scales.png)) to showcase what my program is currently capable of.
+
+There is only one outstanding issue of incomplete implementation. This is to do with measures. Currently, if a time signature is specified (the 4/4 in sample clef ts.png), no notes will be rendered. This is due to the fact that it is difficult to go through the measures and determine how to fit them on each line. I would need to loop through the measures, calculate the size of the measure, compare how much space I have to work with, and possibly change the size of the measures rendering (squish or stretch the spaces between some notes) in order for each measure to properly terminate at the end of each line. This is currently beyond my ability to do, but may be something to work out in the next sprint. Possibly. I would also be completely fine with leaving it out of the project for now. I'll leave that for me to decide when setting up the next sprint.
