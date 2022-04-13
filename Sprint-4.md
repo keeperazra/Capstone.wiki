@@ -1,6 +1,6 @@
 Deliverable statement: To select and implement a basic format for user input such that [this image](/keeperazra/Capstone/blob/main/Images/sample%20scales.png) can be rendered solely based on user input.
 
-[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/3) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
+[GitHub milestone](https://github.com/keeperazra/Capstone/milestone/6) &bull; [GitHub Implementation project](/keeperazra/Capstone/projects/2)
 
 ## Objectives
 * Convert Objectives to discrete tasks
