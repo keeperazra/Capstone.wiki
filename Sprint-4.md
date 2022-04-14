@@ -24,6 +24,7 @@ Week 13 (Third week) report meeting:
 
 ## Weekly Reflections
 ### Week one reflection
+It seems my week one is almost always a break week (with maybe some sprint administration) followed by much more work in weeks two and three. Suffice to say, I've been busy with other obligations. I'm not worried about the implementation of the parser system, as actually, I believe I have the roots for it already existing in the ArgumentParser.
 
 ### Week two reflection
 
