@@ -351,6 +351,7 @@ Parses text file. Reads out configuration, and then can be used to read out the 
 
 #### Properties and Fields
 | Name | Description |
+| -- | -- |
 | _stream | private, StreamReader object containing the stream of the file. Read only |
 | filePath | string, contains the path to the file this parser is parsing. Read only |
 | clef | string, name of the clef glyph |
@@ -363,6 +364,7 @@ Parses text file. Reads out configuration, and then can be used to read out the 
 
 #### Methods
 | Name | Description |
+| -- | -- |
 | FileParser | Constructor, takes the filePath of the file we are parsing and reads for the initial configuration. |
 | LoadGlobals | Private function used in the constructor to read the file in order to initialize some settings. |
 | ReadNote | Attempts to parse the file for the next note object. Returns a [Note](#note-class) object if there is one, null otherwise. |
