@@ -44,4 +44,4 @@ Notes utilize five possible options. The pitch is absolutely always required, bu
   * If provided, duration becomes required.
 
 ## Code implementation
-[[Code Documentation#Parser.cs]]
+[See Code Documentation](/keeperazra/Capstone/wiki/Code-Documentation#parsercs)
