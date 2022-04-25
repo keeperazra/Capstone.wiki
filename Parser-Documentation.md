@@ -44,6 +44,4 @@ Notes utilize five possible options. The pitch is absolutely always required, bu
   * If provided, duration becomes required.
 
 ## Code implementation
-Including sharps and dotted notes may require alterations to the implementation of existing notes. For this reason, full implementation of these things may be omitted. We'll see how it goes.
-
-Implementing a rest as an option may be a good idea for completion's sake.
+[[Code Documentation#Parser.cs]]
