@@ -41,3 +41,10 @@ Each note will be broken into four pieces.
 Another optional part I should implement is rests. This can probably be done as an extension of the notes class (it may also just work as a note with slight modifications).
 
 ### Week three reflection
+I have descended into the depths of strange coding and file parsing, and I have emerged victorious.
+
+In all seriousness, I have added additional features to the Notes class useful for accidentals and dots. This was an extra objective that I added at the last minute, but was somewhat necessary to include (otherwise I'd miss out on some basic features). Other than that, the parser system came together quite well. I had intended to make the system modular, but I couldn't think of an efficient way to do it. I'm also not sure the way I'm doing it is the most efficient, but I'm not investigating other methods. As a result building the system and implementing the input standard wound up being all but the same task (so much so that I have no real comments to differentiate the two).
+
+I have not yet gotten around to polishing my documentation, nor for looking at any stretch goals. At this point, I'm not really sure I will implement any stretch goals (except maybe implementing rests as an option). Documentation I am comfortable waiting a short period to work on, as there is a dedicated assignment due next week for that. For now, all that is left to do is the demonstration.
+
+I do seem to have a habit of pushing deadlines. For that I apologize. It would have been incredibly difficult (if not downright unhealthy) to make any better time on these deadlines.
