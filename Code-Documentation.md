@@ -337,3 +337,42 @@ Implements [IElement](#ielement-class). Used for rendering the time signature gl
 
 </details>
 
+# TextParsing
+Methods and classes used for parsing text input.
+
+## Parser.cs
+Implements a FileParser that can read an input text file and returns note objects one at a time.
+
+<details>
+<summary>Full code breakdown</summary>
+
+### FileParser class
+Parses text file. Reads out configuration, and then can be used to read out the next note in the file.
+
+#### Properties and Fields
+| Name | Description |
+| _stream | private, StreamReader object containing the stream of the file. Read only |
+| filePath | string, contains the path to the file this parser is parsing. Read only |
+| clef | string, name of the clef glyph |
+| clefName | string, name of the clef itself ("alto", "bass", etc.) |
+| timeUpper | int, upper numeral of time signature as parsed from file. |
+| timeLower | int, lower numeral of time signature as parsed from file. |
+| mode | NoteMode (enum), specifying the mode in which we handle unspecified octaves |
+| settings | Dictionary containing useful information between passes of the ReadNote method. |
+| oldModes | ArrayList containing the previous modes in order. Used to "pop" out into the previous mode. |
+
+#### Methods
+| Name | Description |
+| FileParser | Constructor, takes the filePath of the file we are parsing and reads for the initial configuration. |
+| LoadGlobals | Private function used in the constructor to read the file in order to initialize some settings. |
+| ReadNote | Attempts to parse the file for the next note object. Returns a [Note](#note-class) object if there is one, null otherwise. |
+| ReadIfChar | Private function used to abstract some code I used frequently. This method is used to read the file stream, but only advance our position in the file stream if the next character matches the one specified. |
+| CleffToGlyphName | Converts the name of the clef to the name of the clef glyph. |
+| NoteStringToNoteObj | Performs the actual parsing of an extracted string to get a Note object. Returns Note object if valid, null if no valid note. |
+| AccidentalToGlyphName | Converts the accidental specification to the name of the relevant glyph. |
+| ClefOffset | Returns a float value determining the exact position of middle c as determined by the clef. |
+| CalculateOffsetAbsolute | Calculates the staff offset position of a note in Absolute mode (expects an octave to be specified for every note). |
+| CalculateOffsetRelative | Calculates the staff offset position of a note relative to the previous note (unless an octave is specified). |
+| CalculateOffsetFixed | Calculates the staff offset position relative to a fixed octave. |
+
+</details>
