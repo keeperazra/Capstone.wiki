@@ -1,10 +1,10 @@
 Welcome to the Capstone wiki!
 
-For up to date information on the status of this project, check out the Sprints section below, and the Implementation Documentation page linked below. Other pages linked from this page may contain other relevant information but are also likely outdated.
+This project was at first an investigation into a vulnerability in the Score extension to MediaWiki. Since then, the focus has shifted from a detailed breakdown of the LilyPond digital music engraving software (the vulnerable component of Score), to the creation of a new software that demonstrates the possibility of replacing LilyPond for music engraving.
 
-[[Abstract]] &mdash; Originally written at the beginning of the project, this page has been updated little, except to add an updated purpose based on the change in direction that occurred between Design Project 2 and Sprint 1.
+[[Abstract]] &mdash; Provides a high level overview of the project.
 
-[[Background and History]]
+[[Background and History]] &mdash; Details the Score vulnerability and explores why LilyPond is vulnerable.
 
 [[Code Documentation]] &mdash; Documentation for all of the code in [CapstoneSource](/keeperazra/CapstoneSource).
 
@@ -84,7 +84,7 @@ Creation of the parser system.
 * Created [test.png](/keeperazra/Capstone/blob/main/Images/test.png) using the sample input file [sample.txt](/keeperazra/Capstone/blob/main/Images/sample.txt).
 
 # Project milestones
-*This pages were for the early design process, and are not current.*
+*These pages were for the early design process, and are not current.*
 
 [[Project One Milestone]] - [GitHub issues milestone](https://github.com/keeperazra/Capstone/milestone/1).  
 Herein I investigated the original vulnerability in Score.
