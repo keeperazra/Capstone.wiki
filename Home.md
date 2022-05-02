@@ -25,7 +25,7 @@ Explores the plausibility of being able to create new software that can render m
 
 ### Obtained
 * Chosen to work with C# as a programming language.
-** Created [CapstoneSource](/keeperazra/CapstoneSource) repository.
+  * Created [CapstoneSource](/keeperazra/CapstoneSource) repository.
 * Selected SkiaSharp as an image processing library.
 * Rendered sample images ([1](/keeperazra/Capstone/blob/main/Images/demo.png) and [2](/keeperazra/Capstone/blob/main/Images/demo%20notes.png)).
 
