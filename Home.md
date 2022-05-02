@@ -1,6 +1,6 @@
 Welcome to the Capstone wiki!
 
-This project was at first an investigation into a vulnerability in the Score extension to MediaWiki. Since then, the focus has shifted from a detailed breakdown of the LilyPond digital music engraving software (the vulnerable component of Score), to the creation of a new software that demonstrates the possibility of replacing LilyPond for music engraving.
+This project was at first an investigation into a vulnerability in the Score extension to MediaWiki. Since then, the focus has shifted from a detailed breakdown of the LilyPond music engraving software (the vulnerable component of Score), to the creation of a new software that demonstrates the possibility of replacing LilyPond for music engraving.
 
 Digital music engraving may be loosely defined as the process of turning a plaintext input like [this](/keeperazra/Capstone/blob/main/Images/sample.txt) into a [rendered image](/keeperazra/Capstone/blob/main/Images/test.png).
 
